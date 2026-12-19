@@ -1,0 +1,25 @@
+name: AuthSpawn
+version: '2.0.0'
+main: pl.kodari.authspawn.AuthSpawn
+api-version: '1.21.11'
+softdepend: [FastLogin, ProtocolLib]
+commands:
+  spawn:
+    description: Ustawia spawn logowania
+    usage: /spawn register
+    permission: authspawn.admin
+  lobbyset:
+    description: Ustawia lobby po zalogowaniu
+    usage: /lobbyset
+    permission: authspawn.admin
+  register:
+    description: Rejestruje konto
+    usage: /register <haslo> <powtorz-haslo>
+    aliases: [reg]
+  login:
+    description: Loguje na konto
+    usage: /login <haslo>
+    aliases: [l]
+permissions:
+  authspawn.admin:
+    default: op
