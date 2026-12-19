@@ -17,3 +17,5 @@ Wymaga JDK 21 i Gradle 8.10+: `gradle build`. JAR pojawi się w `build/libs/`.
 
 ## Uwaga
 Integracja FastLogin wymaga testu na serwerze z konkretną konfiguracją FastLogin. Projekt nie jest jeszcze zweryfikowany w środowisku produkcyjnym.
+
+CI build workflow configured.
